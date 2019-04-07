@@ -15,11 +15,13 @@ Milestones:
     * submit request to sell page 
     * user panel (super-user, ordinary):
       * super-user: management of complaints, users, products, taboo word list, messaging, transaction statistics
-      * ordinary-user: transaction history (buying page, selling page -> link to sell request), messaging (consider extra feature messaging between users), account management, 
+      * ordinary-user: transaction history (buying page, selling page -> link to sell request), messaging (messaging between friends), account management, friends list 
+    * feedback page : shows feedback profile for any user (default: user him/herself)
+    * leave feedback page : a link to this is provided next to purchase transactions (consider bidirectional rating feature)
 
+Links/Tutorials:
+* https://github.com/typicode/json-server
 
-transactions history, alerts/messages, complaint management (super user responds to complaints,  ordinary 
-  
 
 
 
