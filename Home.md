@@ -22,7 +22,16 @@ Milestones:
 Links/Tutorials:
 * https://github.com/typicode/json-server
 
+Possible creative extensions:
+* shipping/delivery 
+* trading option for payment 
 
+Deadlines: 
+4/10/19
+* Nabil: Wireframes/stories
+* Angelique: ER Diagrams (Products)
+* Ramon: ER Diagrams (Users) 
+* Eric: JSON-server get a demo working with fake schema 
 
 
 
