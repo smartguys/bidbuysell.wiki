@@ -1,9 +1,9 @@
 Welcome to the bidbuysell wiki!
 
-April 7, 2019
+# April 7, 2019
 * We're using REACT + a fake server [JSON server](https://github.com/typicode/json-server) for the back-end
 
-Milestones:
+### Milestones:
 1. Build E/R diagram of database
 2. Build wireframes of the front-end 
 3. Start building pages 
@@ -19,14 +19,14 @@ Milestones:
     * feedback page : shows feedback profile for any user (default: user him/herself)
     * leave feedback page : a link to this is provided next to purchase transactions (consider bidirectional rating feature)
 
-Links/Tutorials:
+### Links/Tutorials:
 * https://github.com/typicode/json-server
 
-Possible creative extensions:
+### Possible creative extensions:
 * shipping/delivery 
 * trading option for payment 
 
-Deadlines: 
+## Deadlines: 
 4/10/19
 * Nabil: Wireframes/stories
 * Angelique: ER Diagrams (Products)
