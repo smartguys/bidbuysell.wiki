@@ -1,7 +1,7 @@
 Welcome to the bidbuysell wiki!
 
 April 7, 2019
-* We're using REACT + a fake server (JSON server) for the back-end
+* We're using REACT + a fake server [JSON server](https://github.com/typicode/json-server) for the back-end
 
 Milestones:
 1. Build E/R diagram of database
