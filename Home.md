@@ -33,6 +33,43 @@ Welcome to the bidbuysell wiki!
 * Ramon: ER Diagrams (Users) 
 * Eric: JSON-server get a demo working with fake schema 
 
+# April 14, 2019 
+Phase II Report Details
+[Google Doc Link](https://docs.google.com/document/d/1UKqRfXSnGldIZFlfue3Ed7mKeXrhesuT-a9163MqKkM/edit?ts=5cb35470)
+ 1. Introduction
+    an overall picture of the system using collaboration class diagram 
 
+ 2. All use cases
+    o Scenarios for each use case: normal AND exceptional scenarios
+    o Collaboration or sequence class diagram for each use case ?? 
+    o State diagram for each case 
+
+ 3. E-R diagrams for the entire system 
+    attributes and key for each class should be provided
+
+ 4. Detailed design:
+    for EVERY method use pseudo-code to delineate the input/output and
+    main functionalities
+    1. User management functions
+       * login
+       * submitApplication
+       * approveApplication 
+       * logout 
+       * editProfile
+
+    2. user account details
+       * seeWarnings
+       * seeTransactionHistory 
+       * currentlyBuying
+       * currentlySelling 
+
+ 5. System screens:
+    demonstrate major GUI screens of the system and a prototype of one
+    functionality of your own choice.
+
+ 6. Minutes of group meetings 
+
+ 7. Address of the git repo (github, gitlab, bitbucket, etc) of your 
+    team's work so far - put all materials including this report ther
 
 
