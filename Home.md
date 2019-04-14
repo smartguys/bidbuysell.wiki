@@ -70,6 +70,17 @@ Phase II Report Details
  6. Minutes of group meetings 
 
  7. Address of the git repo (github, gitlab, bitbucket, etc) of your 
-    team's work so far - put all materials including this report ther
+    team's work so far - put all materials including this report there
 
+## Deadlines: 
+4/17/19
+* Nabil: update Wireframes/stories, front-end for user management for testing 
+* Angelique: ER Diagrams, Collaboration Class Diagram 
+* Ramon: Build User Management functions
+* Eric: User authentication with user session 
+  * User Sessions 
+  * user_id
+  * session_id "_____" 
+  * expiration
+Next Meeting: Wednesday after Software Engineering 
 
