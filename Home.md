@@ -40,16 +40,14 @@ Phase II Report Details
     an overall picture of the system using collaboration class diagram 
 
  2. All use cases
-    o Scenarios for each use case: normal AND exceptional scenarios
-    o Collaboration or sequence class diagram for each use case ?? 
-    o State diagram for each case 
+    *Scenarios for each use case: normal AND exceptional scenarios
+    * Collaboration or sequence class diagram for each use case ?? 
+    * State diagram for each case 
 
- 3. E-R diagrams for the entire system 
-    attributes and key for each class should be provided
+ 3. E-R diagrams for the entire system attributes and key for each class should be provided
 
  4. Detailed design:
-    for EVERY method use pseudo-code to delineate the input/output and
-    main functionalities
+    for EVERY method use pseudo-code to delineate the input/output and main functionalities
     1. User management functions
        * login
        * submitApplication
@@ -64,13 +62,11 @@ Phase II Report Details
        * currentlySelling 
 
  5. System screens:
-    demonstrate major GUI screens of the system and a prototype of one
-    functionality of your own choice.
+    demonstrate major GUI screens of the system and a prototype of one functionality of your own choice.
 
  6. Minutes of group meetings 
 
- 7. Address of the git repo (github, gitlab, bitbucket, etc) of your 
-    team's work so far - put all materials including this report there
+ 7. Address of the git repo (github, gitlab, bitbucket, etc) of your team's work so far - put all materials including this report there
 
 ## Deadlines: 
 4/17/19
