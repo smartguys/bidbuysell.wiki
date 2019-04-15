@@ -6,4 +6,4 @@
 ![Users ER Diagram v1.2](https://raw.githubusercontent.com/smartguys/bidbuysell/master/docs/Users%20ER%20Diagram%20v1.2.png)
 
 ## Bubble Version 1.0
-![Users ER Diagram v1.0](https://raw.githubusercontent.com/smartguys/bidbuysell/blob/master/docs/UsersER.png)
+![Users ER Diagram v1.0](https://raw.github.com/smartguys/bidbuysell/blob/master/docs/UsersER.png)
