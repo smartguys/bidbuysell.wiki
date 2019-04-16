@@ -7,3 +7,5 @@
 
 ## Bubble Version 1.0
 ![Users ER Diagram v1.0](https://github.com/smartguys/bidbuysell/blob/master/docs/UsersER.png)
+
+![Products ER Diagram v1.0](https://github.com/smartguys/bidbuysell/blob/master/docs/ProductsER_Addition.png)
