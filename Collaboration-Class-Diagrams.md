@@ -1,3 +1,3 @@
 ...
-
-(https://github.com/smartguys/bidbuysell/blob/master/docs/CCDApplication.png)
+##Collaboration Class (Robustness) Diagram
+![CCD User Application Processing v1.0](https://github.com/smartguys/bidbuysell/blob/master/docs/CCDApplication.png)
