@@ -80,3 +80,106 @@ Phase II Report Details
   * expiration
 Next Meeting: Wednesday after Software Engineering 
 
+## May 11, 2019
+**1.  Front End (Pages):**
+
+**Nabil**
+- [ ] Homepage
+- [ ] Login Page
+- [ ] Apply Page
+
+**Angelique**
+- [ ] My Account Overview Page
+- [ ] My Account Buying Page
+- [ ] My Account Selling Page
+- [ ] My Account Messages Page
+- [ ] My Account New Messages Page
+- [ ] My Account Edit Profile Page
+- [ ] My Account Transaction History Page
+- [ ] My Account Friends Page 
+
+- [ ] Administrator User Management Page
+- [ ] Administrator Application Management Page
+- [ ] Administrator Listing Management Page
+- [ ] Administrator Transactions Management Page 
+
+**Nabil**
+- [ ] New Item Selling Page
+- [ ] Listing Search Results Page
+- [ ] Individual Listing Page 
+- [ ] Listing Leave Feedback Page
+- [ ] Listing View Feedback Page 
+
+**2. Backend (Models and Routes)**
+
+**Nabil**
+- [ ] User Model: 
+    - [ ] Create User
+    - [ ] Modify User Type
+    - [ ] Manage User (active, suspend etc.) 
+    - [ ] Delete user 
+    - [ ] Get specific user
+    - [ ] Get all users 
+
+**Eric**
+- [ ] Applications Model
+    - [ ] Create Application
+    - [ ] Update Application Status
+    - [ ] Application -> User
+    - [ ] Reject Application 
+    - [ ] Get specific Application
+    - [ ] Get all applications 
+    - [ ] Delete application 
+
+**Ramon**
+- [ ] Listing Model
+    - [ ] Create listing
+    - [ ] Update listing status: approve/reject
+    - [ ] Delete listing
+    - [ ] Get all listing
+    - [ ] Get specific listing
+    - [ ] Get listings match search query 
+    - [ ] Update listing details
+    - [ ] Submit bid to listing
+    - [ ] Get all bidders 
+    - [ ] Get winning bidder
+    - [ ] Listing -> Transaction 
+
+**Eric**
+- [ ] Messages Model
+    - [ ] Create new message
+    - [ ] Get messages for certain user
+    - [ ] Send message 
+    - [ ] Get specific message
+    - [ ] Delete message
+
+**Eric**
+- [ ] Feedback Model
+    - [ ] Submit feedback
+    - [ ] Get listing feedback
+    - [ ] Get all user feedback
+    - [ ] Update feedback
+    - [ ] Delete feedback 
+
+**Ramon**
+- [ ] Transactions Model
+    - [ ] New transaction
+    - [ ] Get specific transaction
+    - [ ] Get all transaction by user
+    - [ ] Get all transactions by date/user
+    - [ ] Get all transactions
+    - [ ] Delete transaction
+
+**Eric**
+- [ ] Notification Model
+    - [ ] Create notification
+    - [ ] Update notification
+    - [ ] Get notification
+    - [ ] Delete notification 
+
+We also have to secure the routes but for now just make them. The above splits are just suggestions. 
+
+
+
+
+
