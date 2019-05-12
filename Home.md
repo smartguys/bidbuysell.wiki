@@ -84,9 +84,9 @@ Next Meeting: Wednesday after Software Engineering
 **1.  Front End (Pages):**
 
 **Nabil**
-- [ ] Homepage
-- [ ] Login Page
-- [ ] Apply Page
+- [X] Homepage
+- [X] Login Page
+- [X] Apply Page
 
 **Angelique**
 - [ ] My Account Overview Page
@@ -104,7 +104,7 @@ Next Meeting: Wednesday after Software Engineering
 - [ ] Administrator Transactions Management Page 
 
 **Nabil**
-- [ ] New Item Selling Page
+- [X] New Item Selling Page
 - [ ] Listing Search Results Page
 - [ ] Individual Listing Page 
 - [ ] Listing Leave Feedback Page
