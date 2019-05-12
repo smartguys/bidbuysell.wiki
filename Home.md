@@ -133,15 +133,15 @@ Next Meeting: Wednesday after Software Engineering
 
 **Ramon**
 - [ ] Listing Model
-    - [ ] Create listing
+    - [X] Create listing
     - [ ] Update listing status: approve/reject
     - [ ] Delete listing
     - [ ] Get all listing
-    - [ ] Get specific listing
-    - [ ] Get listings match search query 
+    - [X] Get specific listing
+    - [X] Get listings match search query 
     - [ ] Update listing details
-    - [ ] Submit bid to listing
-    - [ ] Get all bidders 
+    - [X] Submit bid to listing
+    - [X] Get all bidders 
     - [ ] Get winning bidder
     - [ ] Listing -> Transaction 
 
