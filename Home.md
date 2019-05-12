@@ -105,8 +105,8 @@ Next Meeting: Wednesday after Software Engineering
 
 **Nabil**
 - [X] New Item Selling Page
-- [ ] Listing Search Results Page
-- [ ] Individual Listing Page 
+- [X] Listing Search Results Page
+- [X] Individual Listing Page 
 - [ ] Listing Leave Feedback Page
 - [ ] Listing View Feedback Page 
 
