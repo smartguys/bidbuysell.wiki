@@ -107,7 +107,7 @@ Next Meeting: Wednesday after Software Engineering
 - [X] New Item Selling Page
 - [X] Listing Search Results Page
 - [X] Individual Listing Page 
-- [ ] Listing Leave Feedback Page
+- [X] Listing Leave Feedback Page
 - [ ] Listing View Feedback Page 
 
 **2. Backend (Models and Routes)**
