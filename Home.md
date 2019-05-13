@@ -151,11 +151,9 @@ Next Meeting: Wednesday after Software Engineering
     - [ ] Add user to message thread
     - [ ] Remove user from message thread
     - [ ] Get users in message thread
-
     - [ ] Get all messages
     - [ ] Get messages for certain user
     - [ ] Get specific message
-
     - [ ] Create (add) new message
     - [ ] Delete message
 
