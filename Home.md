@@ -146,11 +146,17 @@ Next Meeting: Wednesday after Software Engineering
     - [ ] Listing -> Transaction 
 
 **Eric**
-- [ ] Messages Model
-    - [ ] Create new message
+- [ ] MessageThread Model
+    - [ ] Create new message thread
+    - [ ] Add user to message thread
+    - [ ] Remove user from message thread
+    - [ ] Get users in message thread
+
+    - [ ] Get all messages
     - [ ] Get messages for certain user
-    - [ ] Send message 
     - [ ] Get specific message
+
+    - [ ] Create (add) new message
     - [ ] Delete message
 
 **Eric**
