@@ -114,20 +114,21 @@ Next Meeting: Wednesday after Software Engineering
 
 **Nabil**
 - [ ] User Model: 
-    - [ ] Create User
+    - [X] Create User
     - [ ] Modify User Type
     - [ ] Manage User (active, suspend etc.) 
     - [ ] Delete user 
     - [ ] Get specific user
-    - [ ] Get all users 
+    - [X] Get all users 
+    - [X] Sign in
 
-**Eric**
+**Nabil**
 - [ ] Applications Model
-    - [ ] Create Application
-    - [ ] Update Application Status
+    - [X] Create Application
+    - [X] Update Application Status
     - [ ] Application -> User
     - [ ] Reject Application 
-    - [ ] Get specific Application
+    - [X] Get specific Application
     - [ ] Get all applications 
     - [ ] Delete application 
 
@@ -180,6 +181,30 @@ Next Meeting: Wednesday after Software Engineering
     - [ ] Update notification
     - [ ] Get notification
     - [ ] Delete notification 
+
+3. Connections
+- [X] Home Page
+- [X] Search Results
+- [ ] Search Result Filters
+- [ ] Login
+- [ ] Logout
+- [ ] Application
+- [ ] View Listing
+- [ ] Choose listing winner
+- [ ] Submit Bid
+- [ ] My Account Overview Page
+- [ ] My Account Buying Page
+- [ ] My Account Selling Page
+- [ ] My Account Messages Page
+- [ ] My Account New Messages Page
+- [ ] My Account Edit Profile Page
+- [ ] My Account Transaction History Page
+- [ ] My Account Friends Page 
+- [ ] Administrator User Management Page
+- [ ] Administrator Application Management Page
+- [ ] Administrator Listing Management Page
+- [ ] Administrator Transactions Management Page 
+- [ ] Leave feedback page
 
 We also have to secure the routes but for now just make them. The above splits are just suggestions. 
 
