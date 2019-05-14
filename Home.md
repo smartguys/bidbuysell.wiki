@@ -134,16 +134,16 @@ Next Meeting: Wednesday after Software Engineering
 **Ramon**
 - [ ] Listing Model
     - [X] Create listing
-    - [ ] Update listing status: approve/reject
-    - [ ] Delete listing
-    - [ ] Get all listing
+    - [X] Update listing status: approve/reject
+    - [ ] ~~Delete listing~~
+    - [X] Get all listing
     - [X] Get specific listing
     - [X] Get listings match search query 
     - [ ] Update listing details
     - [X] Submit bid to listing
     - [X] Get all bidders 
     - [ ] Get winning bidder
-    - [ ] Listing -> Transaction 
+    - [X] Listing -> Transaction 
 
 **Eric**
 - [ ] MessageThread Model
@@ -167,11 +167,11 @@ Next Meeting: Wednesday after Software Engineering
 
 **Ramon**
 - [ ] Transactions Model
-    - [ ] New transaction
+    - [X] New transaction
     - [ ] Get specific transaction
     - [ ] Get all transaction by user
     - [ ] Get all transactions by date/user
-    - [ ] Get all transactions
+    - [X] Get all transactions
     - [ ] Delete transaction
 
 **Eric**
