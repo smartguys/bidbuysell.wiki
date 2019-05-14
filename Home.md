@@ -140,7 +140,8 @@ Next Meeting: Wednesday after Software Engineering
     - [X] Get all listing
     - [X] Get specific listing
     - [X] Get listings match search query 
-    - [ ] Update listing details
+    - [ ] ~~Update listing details~~
+    - [X] Update listing status
     - [X] Submit bid to listing
     - [X] Get all bidders 
     - [ ] Get winning bidder
