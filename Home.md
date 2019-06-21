@@ -99,7 +99,7 @@ Next Meeting: Wednesday after Software Engineering
 - [ ] My Account Friends Page 
 
 - [ ] Administrator User Management Page
-- [ ] Administrator Application Management Page
+- [X] Administrator Application Management Page
 - [ ] Administrator Listing Management Page
 - [ ] Administrator Transactions Management Page 
 
@@ -118,7 +118,7 @@ Next Meeting: Wednesday after Software Engineering
     - [ ] Modify User Type
     - [ ] Manage User (active, suspend etc.) 
     - [ ] Delete user 
-    - [ ] Get specific user
+    - [X] Get specific user
     - [X] Get all users 
     - [X] Sign in
 
@@ -126,10 +126,10 @@ Next Meeting: Wednesday after Software Engineering
 - [ ] Applications Model
     - [X] Create Application
     - [X] Update Application Status
-    - [ ] Application -> User
-    - [ ] Reject Application 
+    - [X] Application -> User
+    - [X] Reject Application 
     - [X] Get specific Application
-    - [ ] Get all applications 
+    - [X] Get all applications 
     - [ ] Delete application 
 
 **Ramon**
@@ -170,9 +170,9 @@ Next Meeting: Wednesday after Software Engineering
 **Ramon**
 - [ ] Transactions Model
     - [X] New transaction
-    - [ ] Get specific transaction
-    - [ ] Get all transaction by user
-    - [ ] Get all transactions by date/user
+    - [X] Get specific transaction
+    - [X] Get all transaction by user
+    - [X] Get all transactions by date/user
     - [X] Get all transactions
     - [ ] Delete transaction
 
@@ -187,13 +187,13 @@ Next Meeting: Wednesday after Software Engineering
 - [X] Home Page
 - [X] Search Results
 - [ ] Search Result Filters
-- [ ] Login
+- [X] Login
 - [ ] Logout
-- [ ] Application
-- [ ] View Listing
+- [X] Application
+- [X] View Listing
 - [ ] Choose listing winner
-- [ ] Submit Bid
-- [ ] My Account Overview Page
+- [X] Submit Bid
+- [X] My Account Overview Page
 - [ ] My Account Buying Page
 - [ ] My Account Selling Page
 - [ ] My Account Messages Page
@@ -202,8 +202,8 @@ Next Meeting: Wednesday after Software Engineering
 - [ ] My Account Transaction History Page
 - [ ] My Account Friends Page 
 - [ ] Administrator User Management Page
-- [ ] Administrator Application Management Page
-- [ ] Administrator Listing Management Page
+- [X] Administrator Application Management Page
+- [X] Administrator Listing Management Page
 - [ ] Administrator Transactions Management Page 
 - [ ] Leave feedback page
 
